@@ -1,0 +1,103 @@
+.sunset {
+  /* margin-left: 20vw; */
+  height: 100vh;
+  width: 80vw;
+  background:
+    radial-gradient(circle, rgb(233, 62, 62) 7%, rgb(242, 127, 26)20%, rgba(35, 67, 155, 0) 35%),
+    linear-gradient(rgb(23, 69, 161) 15%, orange 65%, gold, rgb(38, 62, 219) 75%);
+}
+
+.sunset-collapse {
+  /* margin-left: 20vw; */
+  height: 100vh;
+  width: 100vw;
+  background:
+    radial-gradient(circle, rgb(233, 62, 62) 7%, rgb(242, 127, 26)20%, rgba(35, 67, 155, 0) 35%),
+    linear-gradient(rgb(23, 69, 161) 15%, orange 65%, gold, rgb(38, 62, 219) 75%);
+}
+
+.button {
+  position: fixed;
+  height: 30px;
+  width: 30px;
+  padding-left: 5px;
+  padding-bottom: 10px;
+
+  background-color: #fff;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  display: flex;
+}
+
+.sidebar {
+  width: 20vw;
+  height: 100vh;
+  background: linear-gradient(rgb(247, 115, 115), rgb(159, 235, 159), rgb(118, 118, 227))
+}
+
+.options {
+  width: 100%;
+  height: 4%;
+  display: flex;
+  justify-content: center;
+  font-weight: 200;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgb(224, 220, 220);
+  letter-spacing: 0.01em;
+}
+
+
+a {
+  text-decoration: none;
+  font-size: 30px;
+  color: black;
+}
+
+.home {
+  height: 100vh;
+  width: 80vw;
+
+  background: radial-gradient(circle at top,
+      #3131a1 9%,
+      rgb(90, 89, 89), #4e4c4c 40%,
+      #262626 80%);
+
+}
+
+.sun {
+  height: 100vh;
+  width: 80vw;
+
+
+  background:
+    linear-gradient(#3131a15e,
+      rgba(255, 0, 0, 0.414),
+      #26262654 60%),
+    radial-gradient(circle at center, rgb(232, 78, 6) 15%, rgb(255, 166, 0) 30%, #1a0000 40%, #000 80%);
+}
+
+.sun-collapse {
+  height: 100vh;
+  width: 100vw;
+
+
+  background:
+    linear-gradient(#3131a15e,
+      rgba(255, 0, 0, 0.414),
+      #26262654 60%),
+    radial-gradient(circle at center, rgb(232, 78, 6) 15%, rgb(255, 166, 0) 30%, #1a0000 40%, #000 80%);
+}
+
+.galaxy {
+  height: 100vh;
+  width: 80vw;
+  background:
+    radial-gradient(circle at 20% 30%, #ff00cc55 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, #00ccff55 0%, transparent 40%),
+    radial-gradient(circle at center, #111 0%, #000 100%);
+}
